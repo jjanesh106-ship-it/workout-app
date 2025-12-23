@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Workout App</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+    body {
+      font-family: Arial;
+      margin: 0;
+      background: #f2f2f2;
+      text-align: center;
+    }
+    header {
+      background: #000;
+      color: white;
+      padding: 15px;
+      font-size: 22px;
+    }
+    section {
+      background: white;
+      margin: 15px;
+      padding: 15px;
+      border-radius: 10px;
+    }
+    button {
+      padding: 10px 18px;
+      margin: 6px;
+      border: none;
+      background: #28a745;
+      color: white;
+      border-radius: 6px;
+      font-size: 15px;
+    }
+    h2 { color: #333; }
+  </style>
+</head>
+
+<body>
+
+<header>🏋️ Bodyweight Workout App</header>
+
+<section>
+  <h2>🔥 FAT LOSS WORKOUT</h2>
+
+  <h3>Level 1 – Beginner</h3>
+  <p>Jumping Jacks – 30 sec</p>
+  <p>High Knees – 30 sec</p>
+  <p>Squats – 15 reps</p>
+  <p>Standing Knee Raises – 20 reps</p>
+
+  <h3>Level 2 – Intermediate</h3>
+  <p>Jumping Jacks – 45 sec</p>
+  <p>Mountain Climbers – 30 sec</p>
+  <p>Squats – 20 reps</p>
+  <p>Plank – 30 sec</p>
+  <p>High Knees – 40 sec</p>
+
+  <h3>Level 3 – Advanced</h3>
+  <p>Burpees – 10 reps</p>
+  <p>Jump Squats – 20 reps</p>
+  <p>Mountain Climbers – 40 sec</p>
+  <p>Plank – 45 sec</p>
+  <p>High Knees – 60 sec</p>
+</section>
+
+<section>
+  <h2>💪 STRENGTHENING WORKOUT</h2>
+
+  <h3>Level 1 – Beginner</h3>
+  <p>Wall Push-ups – 15 reps</p>
+  <p>Squats – 15 reps</p>
+  <p>Knee Push-ups – 10 reps</p>
+  <p>Plank – 20 sec</p>
+
+  <h3>Level 2 – Intermediate</h3>
+  <p>Push-ups – 15 reps</p>
+  <p>Squats – 20 reps</p>
+  <p>Lunges – 10 each leg</p>
+  <p>Plank – 30 sec</p>
+
+  <h3>Level 3 – Advanced</h3>
+  <p>Decline Push-ups – 12 reps</p>
+  <p>Jump Squats – 20 reps</p>
+  <p>Bulgarian Split Squats – 10 each leg</p>
+  <p>Plank – 45 sec</p>
+</section>
+
+<section>
+  <h2>⏱ Workout Timer</h2>
+  <p id="time">30</p>
+  <button onclick="startTimer()">Start Timer</button>
+</section>
+
+<script>
+  let time = 30;
+  function startTimer() {
+    if (time >= 0) {
+      document.getElementById("time").innerHTML = time;
+      time--;
+      setTimeout(startTimer, 1000);
+    }
+  }
+</script>
+
+</body>
+</html>
